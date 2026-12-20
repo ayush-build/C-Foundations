@@ -1,0 +1,13 @@
+@"
+# Compiled binaries and executables
+*.exe
+*.out
+*.app
+
+# Object and build files
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+"@ | Out-File -FilePath .gitignore -Encoding utf8
