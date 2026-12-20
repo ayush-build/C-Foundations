@@ -3,6 +3,6 @@
 
 int main()
 {
-    std::cout<<"Ayush World";
+    std::cout<<"Hello World";
     return 0;
 }
